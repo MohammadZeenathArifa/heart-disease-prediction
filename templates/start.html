@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Disease Prediction</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 70vh;
+        }
+        .container {
+            text-align: center;
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 600px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #333;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #555;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        .image-container {
+            margin: 20px 0;
+        }
+        .image-container img {
+            max-width: 50%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .next-button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.2rem;
+            text-align: center;
+            max-width: 200px;
+        }
+        .next-button:hover {
+            background-color: #218838;
+        }
+        footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Heart Disease Prediction</h1>
+        <p>Empowering you with personalized predictions to monitor and improve your heart health.</p>
+        
+        <!-- Image Section -->
+        <div class="image-container">
+            <img src="{{ url_for('static', filename='heart_disease_prediction_logo2_.jpg') }}" alt="Heart Image">
+        </div>
+
+        <!-- Next Button -->
+        <a href="{{ url_for('index') }}" class="next-button">Next</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Heart Disease Prediction &copy; 2024 | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
