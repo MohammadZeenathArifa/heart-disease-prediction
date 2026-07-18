@@ -33,19 +33,20 @@ def predict():
         try:
             # Collect data from form
             features = [
-                float(request.form['age']),
-                float(request.form['sex']),
-                float(request.form['cp']),
-                float(request.form['trestbps']),
-                float(request.form['chol']),
-                float(request.form['thalach']),
-                float(request.form['fbs']),
-                float(request.form['restecg']),
-                float(request.form['exang']),
-                float(request.form['oldpeak']),
-                float(request.form['slope']),
-                float(request.form['thal']),
-            ]
+            float(request.form['age']),
+            float(request.form['sex']),
+            float(request.form['cp']),
+            float(request.form['trestbps']),
+            float(request.form['chol']),
+            float(request.form['fbs']),
+            float(request.form['restecg']),
+            float(request.form['thalach']),
+            float(request.form['exang']),
+            float(request.form['oldpeak']),
+            float(request.form['slope']),
+            float(request.form['ca']),      # New feature
+            float(request.form['thal']),
+        ]
             # Reshape the features for prediction
             features = np.array(features).reshape(1, -1)
 
